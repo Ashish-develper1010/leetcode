@@ -55,6 +55,7 @@ All leetcode questions are available here
 | [2089-find-target-indices-after-sorting-array](https://github.com/Ashish-develper1010/leetcode/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/Ashish-develper1010/leetcode/tree/main/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
 | [2256-minimum-average-difference](https://github.com/Ashish-develper1010/leetcode/tree/main/2256-minimum-average-difference/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/Ashish-develper1010/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/Ashish-develper1010/leetcode/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Ashish-develper1010/leetcode/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2404-most-frequent-even-element](https://github.com/Ashish-develper1010/leetcode/tree/main/2404-most-frequent-even-element/) | Easy |
@@ -206,6 +207,7 @@ All leetcode questions are available here
 | [1914-cyclically-rotating-a-grid](https://github.com/Ashish-develper1010/leetcode/tree/main/1914-cyclically-rotating-a-grid/) | Medium |
 | [2069-walking-robot-simulation-ii](https://github.com/Ashish-develper1010/leetcode/tree/main/2069-walking-robot-simulation-ii/) | Medium |
 | [2075-decode-the-slanted-ciphertext](https://github.com/Ashish-develper1010/leetcode/tree/main/2075-decode-the-slanted-ciphertext/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/Ashish-develper1010/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/Ashish-develper1010/leetcode/tree/main/2946-matrix-similarity-after-cyclic-shifts/) | Easy |
 | [3360-stone-removal-game](https://github.com/Ashish-develper1010/leetcode/tree/main/3360-stone-removal-game/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/Ashish-develper1010/leetcode/tree/main/3498-reverse-degree-of-a-string/) | Easy |
@@ -269,6 +271,7 @@ All leetcode questions are available here
 | [1345-jump-game-iv](https://github.com/Ashish-develper1010/leetcode/tree/main/1345-jump-game-iv/) | Hard |
 | [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/Ashish-develper1010/leetcode/tree/main/1497-check-if-array-pairs-are-divisible-by-k/) | Medium |
 | [1980-find-unique-binary-string](https://github.com/Ashish-develper1010/leetcode/tree/main/1980-find-unique-binary-string/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/Ashish-develper1010/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/Ashish-develper1010/leetcode/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2404-most-frequent-even-element](https://github.com/Ashish-develper1010/leetcode/tree/main/2404-most-frequent-even-element/) | Easy |
 | [2540-minimum-common-value](https://github.com/Ashish-develper1010/leetcode/tree/main/2540-minimum-common-value/) | Easy |
