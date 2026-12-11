@@ -194,6 +194,7 @@ All leetcode questions are available here
 | [3498-reverse-degree-of-a-string](https://github.com/Ashish-develper1010/leetcode/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3614-process-string-with-special-operations-ii](https://github.com/Ashish-develper1010/leetcode/tree/main/3614-process-string-with-special-operations-ii/) | Hard |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Ashish-develper1010/leetcode/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
+| [3983-subsequence-after-one-replacement](https://github.com/Ashish-develper1010/leetcode/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -422,6 +423,7 @@ All leetcode questions are available here
 | [2540-minimum-common-value](https://github.com/Ashish-develper1010/leetcode/tree/main/2540-minimum-common-value/) | Easy |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/Ashish-develper1010/leetcode/tree/main/3633-earliest-finish-time-for-land-and-water-rides-i/) | Easy |
 | [3643-flip-square-submatrix-vertically](https://github.com/Ashish-develper1010/leetcode/tree/main/3643-flip-square-submatrix-vertically/) | Easy |
+| [3983-subsequence-after-one-replacement](https://github.com/Ashish-develper1010/leetcode/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
