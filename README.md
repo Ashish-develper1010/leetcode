@@ -330,6 +330,7 @@ All leetcode questions are available here
 | ------- | ------- |
 | [0048-rotate-image](https://github.com/Ashish-develper1010/leetcode/tree/main/0048-rotate-image/) | Medium |
 | [0062-unique-paths](https://github.com/Ashish-develper1010/leetcode/tree/main/0062-unique-paths/) | Medium |
+| [0319-bulb-switcher](https://github.com/Ashish-develper1010/leetcode/tree/main/0319-bulb-switcher/) | Medium |
 | [0788-rotated-digits](https://github.com/Ashish-develper1010/leetcode/tree/main/0788-rotated-digits/) | Medium |
 | [0836-rectangle-overlap](https://github.com/Ashish-develper1010/leetcode/tree/main/0836-rectangle-overlap/) | Easy |
 | [1344-angle-between-hands-of-a-clock](https://github.com/Ashish-develper1010/leetcode/tree/main/1344-angle-between-hands-of-a-clock/) | Medium |
@@ -649,4 +650,8 @@ All leetcode questions are available here
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/Ashish-develper1010/leetcode/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/Ashish-develper1010/leetcode/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
