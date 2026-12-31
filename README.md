@@ -590,6 +590,7 @@ All leetcode questions are available here
 | [0207-course-schedule](https://github.com/Ashish-develper1010/leetcode/tree/main/0207-course-schedule/) | Medium |
 | [0547-number-of-provinces](https://github.com/Ashish-develper1010/leetcode/tree/main/0547-number-of-provinces/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/Ashish-develper1010/leetcode/tree/main/0785-is-graph-bipartite/) | Medium |
+| [1791-find-center-of-star-graph](https://github.com/Ashish-develper1010/leetcode/tree/main/1791-find-center-of-star-graph/) | Easy |
 | [1971-find-if-path-exists-in-graph](https://github.com/Ashish-develper1010/leetcode/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 | [2076-process-restricted-friend-requests](https://github.com/Ashish-develper1010/leetcode/tree/main/2076-process-restricted-friend-requests/) | Hard |
 ## Number Theory
